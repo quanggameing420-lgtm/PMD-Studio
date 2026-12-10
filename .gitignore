@@ -36,6 +36,9 @@ desktop.ini
 
 # Audio assets - pending redistribution review
 bin/2608_*.wav
+native/build/
+pmdstudio/bundle/MC/
+/pmdstudio/bundle/msdos.exe
 
 # Song fixture - pending redistribution review
 tests/fixtures/pc98_adventuring_with_oneesan.mml
@@ -53,6 +56,3 @@ tests/fixtures/pc98_adventuring_with_oneesan.mml
 # Keep unverified third-party song fixture excluded
 tests/fixtures/pc98_adventuring_with_oneesan.mml
 
-
-# Original third-party PMD bundle
-/pmdstudio/bundle/
