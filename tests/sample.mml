@@ -1,0 +1,105 @@
+#Title		clorkwork
+#Composer	blank
+#Arranger	Pham
+#Tempo		77
+#Option		/v/c
+#Filename	.M2
+
+;instruments
+
+;FM Piano1
+@004 6 6
+ 25  3  9  4  8 25 2  3 0 0 
+ 25  2  9  4 15 10 1  4 1 0 
+ 20  3  9  6  2 15 3  4 2 0 
+ 20  2  9  6  2 10 1  4 3 0 
+
+;FM piano
+@101 4 7 
+ 28  0  8  0  3 32 2 12 3 0 
+ 26 10  7  6  2  0 1  4 3 0 
+ 28  0  8  0  3 30 2 12 7 0 
+ 26 10  7  6  2  0 1  4 7 0 
+
+;FM Slap bass 
+@016 0 6
+ 28 17 18  7  4 32 0 10 6 0 
+ 31 14  6  7  2 38 1  0 3 0 
+ 31 14  6  7  2 28 1  0 6 0 
+ 31 16  4  7  1  0 1  1 3 0 
+
+;Synth string
+@049 4 7 
+ 20  8  0  2  0 31 0  4 7 0 
+ 14  8  1  7  1  0 0  8 7 0 
+ 20  8  0  2  0 31 0  4 3 0 
+ 14  8  1  7  1  0 0  8 3 0 
+;square wave
+E1,2,0,1
+
+
+;intro
+A @004 o3 l16 V103
+A [[a+ > c f]5 a+8 > c f <[a+ > c f]2 c a+ f < a+ f a+ > c < f > c c+ < f > c+ d+ < f a+ > c+ d+ [f a+ > c]2 < f a+ > c < f > c c+ < f > c+ d+ f a+ < c d+ c+ c8]2
+
+;main1
+A @016 o4 l1 V107
+A f l+1 [c+ l+2 d+2 f l+1]3 c+ l+2 d+2 
+
+D @016 o4 l1 V107
+D [r1]8 a+ l+1 [f+ l+2 g+2 a+ l+1]3 f+ l+2 g+2 
+
+B @101 o3 l8 V98
+B [r1]8 [[d+]4 c+4 c+ c4 [c]2 c4 [c+]2 d+4 [d+]3 c+4 c+ c4 c c4 [c+]4]4     
+
+C @101 o3 l8 V98
+C [r1]8 [f]4 f4 f f4 [f]2 f4 [f]3 [[f+]4 f+4 f+ f+4 f+ f+4 [f]8 f4 f f4 [f]2 f4 [f]3]3   
+
+
+E @049 o2 l1 V95
+E [c+ d+ f l+1]2 f l+1 c+ l+2 d+2 f l+1 [c+ l+2 d+2 f l+1]2 c+ l+2 d+2
+
+F @049 o2 l1 V95
+F [f+ g+ a+ l+1]2 a+ l+1 f+ l+2 g+2 a+ l+1 [f+ l+2 g+2 a+ l+1]2 f+ l+2 g+2 
+
+;main2
+A @016 o4 l1 
+A d+16 f8 l+16 g l+1 l+4 
+
+D @016 o4 l1 
+D r4 d l+1 l+4 
+
+B @101 o3 l16 V98
+B [r4]3 a+ a c d < g > d < d a+ a a+ c a g a >[d]2 g a < g a [a+ > c r8]4 [d]2 a+ d g a > d < g
+
+C @101 o3 l16 V98 
+C [r4]8 r2 r1 l+2 [g a [g]2]4 [a]2 g [a+]2 c g a+
+
+;intro 
+G @8 o5 l8 V10
+G r2 r4 r8 d+ d+2 c+ l+16 c l+16 c+ c+ l+16 c l+16 < a+ f1 l+2 < a+1 > c2 c l+16 c+ l+16 d+ c+ l+16 c l+16 < g+ a+1
+
+H @8 o5 l8 V10
+H r2 r4 r8 c c2 < a+ l+16 g+ l+16 a+ a+ l+16 g+ l+16 c+ c+1 l+2 < c+1 d+2 g+ l+16 a+ l+16 > c < a+ l+16 d+ l+16 c+1
+
+;main2
+G @8 o4 l8 V10
+G [r1]7 r2 r4 r4 a+ > c c+ d+ [f d+ < a+ > f+ f d+ f4 < a+ > f d+ f c c+16 c16 < a+ g+ a+ d+ c+ > c+ c < a+ a+4 f > c+ c c+ < c+ f16 d+16 a+ > c+]2
+
+H @8 o4 l8 V10
+H [r1]7 r2 r8 r4 r4 [f]2 a+ > c [c+ c < f [a+]3 a+4 c+ [a+]3 d+ f16 d+16 c+ c f [a+]2 f+ f d+ f4 < a+ > f d+ f < a+ > c+16 c16 c+ d+]2
+
+D @016 o4 l16 
+D d+4 f3 g1 l+1 l+1 l+1 l+1 l+1 l+1 l+1 
+
+A @016 o4 l16 
+A r4 d l+1 l+1 l+1 l+1 l+1 l+1 l+1 
+
+;drums
+K R0 R1
+;intro rhythm
+R0 [r1]8 r16 [@256c16]4 r16 [@256c16 r16 [@128c16]2]31 
+;main1 rhthym
+R1 [@258c16 V100 r16 @129c16 V120 @128c16 V100]32 
+;main 2 rhythm
+R2 []

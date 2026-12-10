@@ -1,0 +1,58 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Native generated build files
+native/build/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Locally bundled native binaries
+
+
+# Audio assets - pending redistribution review
+bin/2608_*.wav
+
+# Song fixture - pending redistribution review
+tests/fixtures/pc98_adventuring_with_oneesan.mml
+
+# Ignore MML source files by default
+*.mml
+*.MML
+
+# Allow MML files used by automated tests
+!tests/*.mml
+!tests/**/*.mml
+!tests/*.MML
+!tests/**/*.MML
+
+# Keep unverified third-party song fixture excluded
+tests/fixtures/pc98_adventuring_with_oneesan.mml
+
+
+# Original third-party PMD bundle
+/pmdstudio/bundle/

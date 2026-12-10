@@ -1,0 +1,21 @@
+PMD Studio v20c native seek/drum fixes — Windows rebuild note
+
+The native C adapter source includes the v20c seek/loop/drum restoration changes,
+but the bundled Windows DLL was not rebuilt in this development environment.
+PMD Studio v21 adds Python/Tkinter piano-roll and documentation features only; it
+does not add a new native API or require a new DLL specifically for note editing.
+
+However, rebuild the native engine on Windows before relying on the v20c audio seek,
+drum restoration, octave/instrument-state restoration or Loop-off playback fixes.
+
+From a Windows Developer Command Prompt in this project directory, run:
+
+    native\build_windows.bat
+
+Requirements: Git, CMake and a supported Visual Studio C++ x64 toolchain.
+The script fetches the pinned 98FMPlayer source and writes:
+
+    native\build\Release\pmdstudio_engine.dll
+
+Replace the old `bin\pmdstudio_engine.dll` with the rebuilt DLL (or select the
+rebuilt path in Audio Settings) before testing those native playback corrections.
